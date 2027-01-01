@@ -1,0 +1,53 @@
+name: "Feature request"
+description: "Suggest a new feature or developer-experience improvement."
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing an idea. This report will be **public**. Do not include security vulnerabilities, secrets, personal data, private code or account-specific details.
+        Read the [roadmap](https://github.com/genzcloud-dev/genzcloud-roadmap/blob/main/ROADMAP.md) first; future items are directional, not delivery promises.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Feature area"
+      options:
+        - "Deployment experience"
+        - "Project management"
+        - "Dashboard / UI"
+        - "CLI / SDK / API"
+        - "Developer documentation / examples"
+        - "Usage / analytics"
+        - "Database / package registry preview"
+        - "Future runtime / infrastructure"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What problem are you trying to solve?"
+      description: "Describe the workflow and the friction you encounter. Avoid sensitive details."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "What outcome would help?"
+      description: "Describe what the proposed improvement would enable and who it would help."
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: "Current workaround (optional)"
+      description: "What have you tried or how are you handling this today?"
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Public feedback checklist"
+      options:
+        - label: "I checked the roadmap and existing requests for duplicates."
+          required: true
+        - label: "I removed confidential information and understand this request is not a release commitment."
+          required: true

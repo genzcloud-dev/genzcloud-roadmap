@@ -1,0 +1,70 @@
+name: "Bug report"
+description: "Report a reproducible, non-security GENZCLOUD bug."
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be **public**. Do not include vulnerabilities, credentials, account or project IDs, private code, personal data, or unredacted logs/screenshots.
+        For security or account-specific problems, use the official dashboard support interface at [GENZCLOUD](https://genzcloud.site/) and review the [security guidance](https://docs.genzcloud.site/reference/security/).
+        If the service seems unavailable, check [system status](https://genzcloud.site/status) first.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Affected area"
+      description: "Choose the area where you observed the bug."
+      options:
+        - "Dashboard / UI"
+        - "Static website deployment"
+        - "React/Vite build"
+        - "ZIP upload"
+        - "GitHub deployment"
+        - "Deployment history / logs / preview"
+        - "Usage / analytics"
+        - "CLI"
+        - "SDK / API"
+        - "Documentation / templates / examples"
+        - "Limited preview feature"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version and environment (optional)"
+      description: "For example, CLI v0.2.1; Node 24; Windows 11. Do not include usernames, IP addresses or account identifiers."
+      placeholder: "CLI version, browser or OS"
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to reproduce"
+      description: "Provide the smallest reproducible example using authorized, non-sensitive content."
+      placeholder: |
+        1. Open the affected feature.
+        2. Perform the relevant action.
+        3. Observe the result.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result"
+      description: "Explain what happened. A redacted error message is fine."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result"
+      description: "Describe what should have happened within the currently supported feature set."
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Public reporting checklist"
+      options:
+        - label: "I checked for existing issues and read the relevant documentation."
+          required: true
+        - label: "This is a non-security issue, and I removed credentials, personal data and private content."
+          required: true

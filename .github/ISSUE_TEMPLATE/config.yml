@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "System status"
+    url: "https://genzcloud.site/status"
+    about: "Check service availability before reporting an outage."
+  - name: "Private account support and security reporting"
+    url: "https://docs.genzcloud.site/reference/security/"
+    about: "Follow official dashboard support guidance for private issues and vulnerabilities; do not post them publicly."
+  - name: "Developer documentation"
+    url: "https://docs.genzcloud.site/"
+    about: "Read current feature availability, deployment guides and troubleshooting."
